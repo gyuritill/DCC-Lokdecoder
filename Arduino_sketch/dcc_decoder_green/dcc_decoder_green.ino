@@ -614,12 +614,12 @@ void loop(){
   if(targetSpeed != actualSpeed){
     newSpeedStep = millis();
     if(targetSpeed > actualSpeed){   // accelerating
-      if((newSpeedStep - lastSpeedStep) > accRate*896/(numSpeedSteps-1)){
+      if((newSpeedStep - lastSpeedStep) > accRate*896UL/(numSpeedSteps-1)){
         lastSpeedStep = newSpeedStep;
         actualSpeed++;
       }
     }else{                  // decelerating
-      if((newSpeedStep - lastSpeedStep) > decRate*896/(numSpeedSteps-1)){
+      if((newSpeedStep - lastSpeedStep) > decRate*896UL/(numSpeedSteps-1)){
         lastSpeedStep = newSpeedStep;
         actualSpeed--;
       }
